@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://terrryzee.github.io/sitemap.xml
+Sitemap: https://ter2yz1n.github.io/sitemap.xml
