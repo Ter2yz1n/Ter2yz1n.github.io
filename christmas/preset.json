@@ -1,0 +1,24 @@
+{
+  "enabled": true,
+  "lockPreset": true,
+  "greeting": "Merry Christmas",
+  "themeId": "classicEmerald",
+  "blessing": {
+    "to": "TO: 亲爱的朋友",
+    "lines": [
+      "圣诞快乐！",
+      "但愿这个冬天，爱与好运同在，",
+      "在无法预料的未来里，",
+      "我们平安就好。",
+      "祝眉目舒展，顺问冬安。"
+    ],
+    "sender": "Ter2yz1n",
+    "fireworkText": "圣诞快乐"
+  },
+  "photos": [
+    "./photos/1.jpg",
+    "./photos/2.jpg",
+    "./photos/3.jpg",
+    "./photos/4.jpg"
+  ]
+}

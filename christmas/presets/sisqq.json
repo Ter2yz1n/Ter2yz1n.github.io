@@ -1,0 +1,37 @@
+{
+  "enabled": true,
+  "lockPreset": true,
+  "greeting": "Merry Christmas",
+  "themeId": "classicEmerald",
+  "blessing": {
+    "to": "TO: 亲爱的你",
+    "lines": [
+      "圣诞快乐！",
+      "但愿这个冬天，爱与好运同在，",
+      "在无法预料的未来里，",
+      "我们平安就好。",
+      "祝眉目舒展，顺问冬安。"
+    ],
+    "sender": "",
+    "fireworkText": ""
+  },
+  "photos": [
+    "./photos/sisqq/01.jpg",
+    "./photos/sisqq/02.jpg",
+    "./photos/sisqq/03.jpg",
+    "./photos/sisqq/04.jpg",
+    "./photos/sisqq/05.jpg",
+    "./photos/sisqq/06.jpg",
+    "./photos/sisqq/07.jpg",
+    "./photos/sisqq/08.jpg",
+    "./photos/sisqq/09.jpg",
+    "./photos/sisqq/10.jpg",
+    "./photos/sisqq/11.jpg",
+    "./photos/sisqq/12.jpg",
+    "./photos/sisqq/13.jpg",
+    "./photos/sisqq/14.jpg",
+    "./photos/sisqq/15.jpg",
+    "./photos/sisqq/16.jpg",
+    "./photos/sisqq/17.jpg"
+  ]
+}
